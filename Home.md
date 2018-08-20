@@ -11,4 +11,4 @@ This is the first page and I wrote it on August 20 2018.
 
 ***
 
-This is a link to [Merkle trie](Merkle Trie)
+This is a link to something
